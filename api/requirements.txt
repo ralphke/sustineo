@@ -9,7 +9,7 @@ azure-monitor-opentelemetry-exporter
 opentelemetry-instrumentation-fastapi
 openai[realtime]
 azure-cosmos
-aiohttp==3.11.18
+aiohttp==3.13.3
 aiofiles
 types-aiofiles
 mypy
